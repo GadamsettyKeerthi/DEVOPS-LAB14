@@ -22,7 +22,7 @@ mysql:
 # Backend Configuration
 # =====================
 backend:
-  image: bojanapallimeenapadmasiri/k8-backend3:latest
+  image: gadamsettykeerthi/k8-backend4:latest
   replicas: 2
   port: 1955
   nodePort: 30028
@@ -43,7 +43,7 @@ backend:
 # Frontend Configuration
 # =====================
 frontend:
-  image: bojanapallimeenapadmasiri/k8-frontend3:latest
+  image: gadamsettykeerthi/k8-frontend4:latest
   replicas: 2
   port: 80
   nodePort: 30086
